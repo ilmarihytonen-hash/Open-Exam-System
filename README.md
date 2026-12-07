@@ -2,7 +2,7 @@ This software is free to use and distribute under the GNU GPLv3 (GNU General Pub
 
 This software contains/will contain next features:
   status:    feature:
-  not done    A vm(virtual machine) that has the examination enviorement inside of it and is simple and easy to install and use for the examinee and examiner.
+  not done    A vm(virtual machine) that has the examination enviroment inside of it and is simple and easy to install and use for the examinee and examiner.
   not done    A simple to Use and install Linux server software that can be easily installed.
   not done    Examinee software MAC support.
   not done    Examinee software Linux support.
